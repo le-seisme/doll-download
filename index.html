@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doll</title>
+  <link rel="icon" href="doll-face.png">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: grid;
+      place-items: center;
+      /* the app icon's fill: its pink, lighter at the top */
+      background: linear-gradient(#faaaa4, #e5837a);
+      background: linear-gradient(color(display-p3 0.96 0.67 0.64), color(display-p3 0.87 0.5 0.47));
+    }
+    a { display: block; border-radius: 50%; outline-offset: 8px; }
+    a:focus-visible { outline: 3px solid #fff; }
+    img {
+      display: block;
+      width: min(60vmin, 440px);
+      height: auto;
+      filter: drop-shadow(0 18px 30px rgb(120 40 35 / 0.35));
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    a:hover img { transform: scale(1.04) rotate(-2deg); }
+    a:active img { transform: scale(0.97); transition-duration: 0.1s; }
+    @media (prefers-reduced-motion: reduce) { img { transition: none; } a:hover img { transform: none; } }
+  </style>
+</head>
+<body>
+  <!-- the installer of the latest release (the same name every version), published by the app repo's release script -->
+  <a href="https://github.com/le-seisme/doll-download/releases/latest/download/Doll.dmg" download aria-label="Download Doll for Mac">
+    <img src="doll-face.png" alt="Doll" width="900" height="866">
+  </a>
+</body>
+</html>
